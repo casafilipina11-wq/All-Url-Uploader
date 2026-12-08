@@ -10,6 +10,7 @@ from config import Settings
 from utils.logging_config import setup_logging
 from routers.callbacks import router as callbacks_router
 from routers.commands import router as commands_router
+from routers.gdrive_handler import router as gdrive_router   
 from routers.intake import router as intake_router
 from routers.thumbnails import router as thumbnails_router
 from services.cooldown import CooldownManager
@@ -21,6 +22,7 @@ def create_dispatcher(settings: Settings) -> Dispatcher:
     dispatcher = Dispatcher()
     dispatcher.include_router(commands_router)
     dispatcher.include_router(thumbnails_router)
+    dispatcher.include_router(gdrive_router)                  
     dispatcher.include_router(intake_router)
     dispatcher.include_router(callbacks_router)
     dispatcher.workflow_data.update(
