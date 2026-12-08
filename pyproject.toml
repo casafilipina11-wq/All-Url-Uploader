@@ -9,7 +9,8 @@ description = "Telegram bot that uploads direct links and yt-dlp supported media
 readme = "README.md"
 requires-python = ">=3.11,<3.12"
 dependencies = [
-    "aiogram>=3.21.0,<4",
+    "aiogram==3.22.0",
+    "pydantic>=2.4.1,<2.12",
     "aiohttp>=3.14.3,<4",
     "hachoir>=3.3.0,<4",
     "python-dotenv>=1.0.1,<2",
